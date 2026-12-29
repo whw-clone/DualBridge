@@ -1,38 +1,24 @@
-# Gradle
-.gradle/
+# 依赖
+node_modules/
+miniprogram_npm/
+
+# 构建产物 / 覆盖率
 build/
-.kotlin/
-!gradle/wrapper/gradle-wrapper.jar
+dist/
+coverage/
 
-# Local Android SDK / NDK paths
-local.properties
+# 微信开发者工具的个人本地配置（不应提交）
+project.private.config.json
 
-# Android Studio / IntelliJ
+# IDE / 编辑器
 .idea/
+.vscode/
 *.iml
-captures/
 
-# Native build outputs
-.externalNativeBuild/
-.cxx/
+# 本地工具与状态（如 .omx 日志、会话状态）
+.omx/
 
-# Signing secrets
-*.jks
-*.keystore
-keystore.properties
-
-# Build outputs
-*.apk
-*.aab
-*.ap_
-*.dex
-*.class
-
-# Logs and profiling
+# 日志与系统文件
 *.log
-*.hprof
-
-# OS / editor files
 .DS_Store
 Thumbs.db
-*.swp
